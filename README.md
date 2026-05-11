@@ -59,29 +59,29 @@ https://api.openweathermap.org/data/2.5/weather?q=Cairo&appid=API_KEY&units=metr
 
 ## How to Run the Project
 
-1️⃣ open the project
+1- open the project
 git clone <repo-url>
 cd weather_project
 
-2️⃣ Create Virtual Environment
+2-Create Virtual Environment
 python -m venv venv
 
-3️⃣ Activate Virtual Environment
+3- Activate Virtual Environment
 
 Windows (PowerShell):
 
 venv\Scripts\activate
 
-4️⃣ Install Requirements
+4- Install Requirements
 pip install -r requirements.txt
 
-5️⃣ Run Migrations
+5- Run Migrations
 python manage.py migrate
 
-6️⃣ Run Server
+6- Run Server
 python manage.py runserver
 
-7️⃣ Open Browser
+7- Open Browser
 http://127.0.0.1:8000/
 
 
@@ -101,5 +101,5 @@ more advanced error handling
 
 ## Author
 
-## Rana
+Rana
 ## Weather App using Django & OpenWeather API
